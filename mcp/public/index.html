@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ellinika connector</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;color:#1d2433}code{background:#eef1f6;padding:.1em .35em;border-radius:4px;word-break:break-all}</style></head>
+<body>
+<h1>Ελληνικά: connector</h1>
+<p>A read-only <a href="https://modelcontextprotocol.io">MCP</a> server for the content of the <a href="https://devja0717.github.io/ellinika/">Ellinika</a> Greek course.</p>
+<p>Connector URL: <code id="u">/mcp</code></p>
+<p>In Claude: Settings → Connectors → Add custom connector → paste the URL above.</p>
+<p>Tools: search, fetch, list_resources, lookup_word, get_vocabulary, practice_items.</p>
+<p>Personal, non-commercial use. Beginner grammar notes: Poulopoulou, <i>Modern Greek: Grammar Notes for Absolute Beginners</i>, ΣΕΑΒ/Kallipos 2015, CC BY-NC-SA 3.0 GR.</p>
+<script>document.getElementById("u").textContent=location.origin+"/mcp"</script>
+</body></html>

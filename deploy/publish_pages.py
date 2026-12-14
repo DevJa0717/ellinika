@@ -14,14 +14,15 @@ uploads/ is left out: it holds the original uploaded books (copyrighted), and th
 Files in the repo that no longer exist in the project are deleted, except .git, .github, .nojekyll and README.md.
 offline-files.json ("Save every lesson for offline use") is regenerated from the runtime JSON and photos.
 Repo-owned paths (REPO_OWNED): library/digest/ and deploy/news/ are written straight into the repo by the daily news digest task
-(deploy/news/), so this script never copies them from the project or deletes them; the newest 7 issues stay on the offline list."""
+(deploy/news/), so this script never copies them from the project or deletes them; the newest 7 issues stay on the offline list.
+mcp/ (the Claude connector server, see mcp/README.md) is also repo-owned: it lives only in the repo."""
 import os, sys, json, shutil, filecmp
 
 ROOT = "/mnt/project-files"
 if len(sys.argv) < 2: sys.exit(__doc__)
 REPO = os.path.abspath(sys.argv[1])
 KEEP = {".git", ".github", ".nojekyll", "README.md"}
-REPO_OWNED = ("library/digest/", "deploy/news/")
+REPO_OWNED = ("library/digest/", "deploy/news/", "mcp/")
 SKIP_NAMES = {"__pycache__", ".DS_Store", "ellinika-netlify.zip", "netlify.toml", "_headers"}
 
 def walk(src, dst_prefix):

@@ -1,0 +1,13 @@
+{
+  "name": "ellinika-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only MCP connector for the Ellinika Greek course content",
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "build": "node build/build-index.mjs",
+    "dev": "node dev-server.mjs",
+    "test": "node test.mjs"
+  }
+}
